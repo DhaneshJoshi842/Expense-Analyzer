@@ -1,0 +1,41 @@
+Date,Category,Description,Amount,Type
+2026-10-01,Salary,Monthly salary,39000,Income
+2026-10-02,Food,Breakfast,120,Expense
+2026-10-04,Travel,Metro card recharge,500,Expense
+2026-10-06,Utilities,Electricity bill,1450,Expense
+2026-10-08,Food,Dinner with friends,850,Expense
+2026-10-10,Gym,Monthly membership,1500,Expense
+2026-10-12,Shopping,T-shirt,699,Expense
+2026-10-15,Entertainment,Movie tickets,449.50,Expense
+2026-10-18,Food,Groceries,1320,Expense
+2026-10-20,Freelance,Website project,5000,Income
+2026-10-22,Travel,Petrol,800,Expense
+2026-10-25,Utilities,Mobile recharge,299,Expense
+2026-10-28,Food,Lunch,180,Expense
+2026-11-01,Food,Lunch,150,Expense
+2026-11-01,Salary,Monthly salary,39000,Income
+2026-11-03,Utilities,Internet bill,799,Expense
+2026-11-05,Travel,Cab to office,320,Expense
+2026-11-07,Food,Groceries,1150,Expense
+2026-11-10,Travel,Petrol,500,Expense
+2026-11-12,Entertainment,Netflix subscription,649,Expense
+2026-11-15,Shopping,Shoes,1800,Expense
+2026-11-17,Gym,Monthly membership,1500,Expense
+2026-11-19,Food,Pizza night,560,Expense
+2026-11-22,Shopping,Diwali gifts,3200,Expense
+2026-11-25,Utilities,Electricity bill,1280,Expense
+2026-11-28,Food,Dinner,240,Expense
+2026-12-01,Food,Lunch,200,Expense
+2026-12-01,Salary,Monthly salary,39000,Income
+2026-12-03,Utilities,Internet bill,799,Expense
+2026-12-05,Freelance,Logo design,2500,Income
+2026-12-06,Travel,Train tickets,1250,Expense
+2026-12-08,Food,Groceries,1400,Expense
+2026-12-10,Gym,Protein,2500,Expense
+2026-12-12,Entertainment,Concert,1999,Expense
+2026-12-15,Travel,Petrol,600,Expense
+2026-12-18,Shopping,Winter jacket,2799.99,Expense
+2026-12-20,Food,Cafe,330,Expense
+2026-12-24,Shopping,Christmas gifts,1500,Expense
+2026-12-27,Utilities,Electricity bill,1100,Expense
+2026-12-30,Food,New year party,950,Expense
